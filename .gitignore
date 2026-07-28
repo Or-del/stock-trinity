@@ -1,0 +1,4 @@
+.DS_Store
+__MACOSX/
+*.zip
+.qoder/settings.local.json

@@ -1,0 +1,14 @@
+{
+  "name": "stock-trinity",
+  "displayName": "Stock Trinity — 三合一股票分析",
+  "version": "1.0.0",
+  "description": "Orchestration layer: realtime data (Tencent Finance) → Serenity supply-chain research → Prism 3-persona decision (Seri/DaoShi/Cat)",
+  "descriptionZh": "三合一编排层：实时数据（腾讯财经）→ Serenity 产业链卡点研究 → 三棱镜三人格决策（Seri/道士/Cat）",
+  "author": {
+    "name": "Or-del"
+  },
+  "keywords": ["qoder-plugin", "skill", "stock", "trading", "orchestration", "supply-chain", "technical-analysis"],
+  "category": "finance",
+  "tags": ["skill", "stock", "trinity", "serenity", "prism", "a-share", "us-stock", "hk-stock"],
+  "skills": "./skills/"
+}
